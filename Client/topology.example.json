@@ -1,0 +1,56 @@
+{
+  "source_id": 0,
+  "max_neighbors": 2,
+  "max_hops": 5,
+  "pdr_window": 10,
+  "feedback_timeout_s": 5.0,
+  "server": {
+    "node_id": 4,
+    "udp_bind": ["0.0.0.0", 7005],
+    "udp": ["127.0.0.1", 7005],
+    "tcp_bind": ["0.0.0.0", 7006],
+    "tcp": ["127.0.0.1", 7006]
+  },
+  "nodes": {
+    "0": {
+      "udp_bind": ["0.0.0.0", 7100],
+      "udp": ["127.0.0.1", 7100],
+      "neighbors": [1, 2],
+      "battery": 1.0,
+      "telemetry": {"humidity": 50.0, "temperature": 25.0, "jammer_rss": -90.0},
+      "observations": {
+        "1": {"relative_distance": 80.0, "speed": 8.0, "channel_gain": 0.8},
+        "2": {"relative_distance": 95.0, "speed": 9.0, "channel_gain": 0.7}
+      }
+    },
+    "1": {
+      "udp": ["127.0.0.1", 7101],
+      "neighbors": [3, 4],
+      "battery": 0.9,
+      "telemetry": {"humidity": 50.0, "temperature": 25.0, "jammer_rss": -90.0},
+      "observations": {
+        "3": {"relative_distance": 70.0, "speed": 7.0, "channel_gain": 0.8},
+        "4": {"relative_distance": 100.0, "speed": 0.0, "channel_gain": 0.9}
+      }
+    },
+    "2": {
+      "udp": ["127.0.0.1", 7102],
+      "neighbors": [3, 4],
+      "battery": 0.9,
+      "telemetry": {"humidity": 50.0, "temperature": 25.0, "jammer_rss": -90.0},
+      "observations": {
+        "3": {"relative_distance": 75.0, "speed": 7.0, "channel_gain": 0.8},
+        "4": {"relative_distance": 110.0, "speed": 0.0, "channel_gain": 0.8}
+      }
+    },
+    "3": {
+      "udp": ["127.0.0.1", 7103],
+      "neighbors": [4],
+      "battery": 0.8,
+      "telemetry": {"humidity": 50.0, "temperature": 25.0, "jammer_rss": -90.0},
+      "observations": {
+        "4": {"relative_distance": 60.0, "speed": 0.0, "channel_gain": 0.9}
+      }
+    }
+  }
+}
